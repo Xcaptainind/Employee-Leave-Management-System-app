@@ -1,0 +1,42 @@
+name: flutter_leave_app
+description: A new Flutter project for leave management.
+
+publish_to: 'none' # Remove this line if you want to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For sleek, simple animations
+  flutter_animate: ^4.5.0
+  
+  # For the calendar view
+  table_calendar: ^3.1.0
+  
+  # For state management (highly recommended)
+  provider: ^6.1.2
+  
+  # For date formatting
+  intl: ^0.19.0
+  
+
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # To add assets like logos or Lottie animations
+  # assets:
+  #   - assets/images/logo.png
+  #   - assets/animations/loading.json
